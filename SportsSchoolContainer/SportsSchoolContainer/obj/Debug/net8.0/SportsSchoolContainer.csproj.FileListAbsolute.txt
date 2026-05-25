@@ -1,0 +1,15 @@
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\bin\Debug\net8.0\SportsSchoolContainer.exe
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\bin\Debug\net8.0\SportsSchoolContainer.deps.json
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\bin\Debug\net8.0\SportsSchoolContainer.runtimeconfig.json
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\bin\Debug\net8.0\SportsSchoolContainer.dll
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\bin\Debug\net8.0\SportsSchoolContainer.pdb
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.AssemblyInfoInputs.cache
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.AssemblyInfo.cs
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.csproj.CoreCompileInputs.cache
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.sourcelink.json
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.dll
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\refint\SportsSchoolContainer.dll
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.pdb
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\SportsSchoolContainer.genruntimeconfig.cache
+C:\Users\Динара\OneDrive\Desktop\prakt7_oaip\SportsSchoolContainer\SportsSchoolContainer\obj\Debug\net8.0\ref\SportsSchoolContainer.dll
